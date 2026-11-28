@@ -1,0 +1,5 @@
+import React from 'react';
+import {NavLink,Outlet} from 'react-router-dom';
+export default function Layout({modo,cambiarModo}) {
+ return <div className="shell"><aside><NavLink className="brand" to="/"><b className="logo">I</b><div>ink<span>studio</span><small>STUDIO MANAGEMENT</small></div></NavLink><div className="navlabel">ESPACIO DE TRABAJO</div><nav><NavLink to="/" end><b>▦</b> Inicio</NavLink><NavLink to="/tatuadores"><b>♙</b> Tatuadores</NavLink><NavLink to="/citas"><b>▤</b> Citas</NavLink></nav><div className="asidebottom"><div className="navlabel">CONEXIÓN</div><button className="source" onClick={cambiarModo}><span className="dot"/> {modo==='demo'?'Datos de demostración':'API Express'}<small>{modo==='demo'?'Conectar API →':'Volver a demostración →'}</small></button><div className="profile"><b>IS</b><div>Administración<small>InkStudio</small></div></div></div></aside><main><header className="top"><span>Espacio de trabajo / InkStudio</span><span className="tag">{modo==='demo'?'Vista de demostración':'API REST seleccionada'}</span></header><Outlet/></main></div>;
+}
