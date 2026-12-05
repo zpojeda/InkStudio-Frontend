@@ -13,3 +13,6 @@ export const obtenerCita = id => solicitar(`/citas/${id}`);
 export const crearCita = datos => solicitar('/citas', {method:'POST',body:JSON.stringify(datos)});
 export const actualizarCita = (id, datos) => solicitar(`/citas/${id}`, {method:'PUT',body:JSON.stringify(datos)});
 export const eliminarCita = id => solicitar(`/citas/${id}`, {method:'DELETE'});
+export const crearTatuador = datos => solicitar('/tatuadores', {method:'POST',body:JSON.stringify(datos)});
+export const actualizarTatuador = (id, datos) => solicitar(`/tatuadores/${id}`, {method:'PUT',body:JSON.stringify(datos)});
+export const eliminarTatuador = id => solicitar(`/tatuadores/${id}`, {method:'DELETE'});
